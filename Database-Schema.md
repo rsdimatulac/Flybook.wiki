@@ -68,12 +68,14 @@
 | `id`             | integer         | not null, primary key      |
 | `user_id`        | integer         | not null                   |
 | `post_id`        | integer         | not null                   |
+| `comment_id`     | integer         | not null                   |
 | `like_type`      | string(10)      | not null, default post     |
 | `created_at`     | datetime        | not null                   |
 | `updated_at`     | datetime        | not null                   |
 
 - `user_id` references `users(id)`
 - `post_id` references `posts(id)`
+- `comment_id` references `comments(id)`
 - A `like` **belongsTo** a `user`
 - A `like` **belongsTo** a `post`
 - A `like` **belongsTo** a `comment`
