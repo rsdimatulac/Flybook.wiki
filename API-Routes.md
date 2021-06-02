@@ -25,8 +25,8 @@
 <!-- Note: All comments on a specific post will be included in the return value of a GET request for a single post -->
 
 ### `friends`
-* POST /api/friendships - Send a friend request
-* DELETE /api/friendships/:fr_id - Delete a friend or cancel a friend request
+* POST /api/friends - Send a friend request
+* DELETE /api/friends/:fr_id - Delete a friend or cancel a friend request
 
 ### `likes`
 * POST /api/posts/:post_id/likes - like a post
