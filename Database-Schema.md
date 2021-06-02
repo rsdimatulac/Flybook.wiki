@@ -1,4 +1,4 @@
-<!-- [[/images/Flybook.png|Database Schema]] -->
+[[/images/Flybook.png|Database Schema]]
 
 # **Database Schema**
 
@@ -33,7 +33,7 @@
 | `user_id`        | integer         | not null                 |
 | `wall_id`        | integer         | not null                 |
 | `body`           | text            | not null                 |
-| `photo_url`      | string(500)     |                          | 
+| `photo_src`      | string(500)     |                          | 
 | `created_at`     | datetime        | not null                 |
 | `updated_at`     | datetime        | not null                 |
 
@@ -64,13 +64,14 @@
 
 ## `likes`
 
-| column name      | data type       | details                  |
-|------------------|-----------------|--------------------------|
-| `id`             | integer         | not null, primary key    |
-| `user_id`        | integer         | not null                 |
-| `post_id`        | integer         | not null                 |
-| `created_at`     | datetime        | not null                 |
-| `updated_at`     | datetime        | not null                 |
+| column name      | data type       | details                    |
+|------------------|-----------------|----------------------------|
+| `id`             | integer         | not null, primary key      |
+| `user_id`        | integer         | not null                   |
+| `post_id`        | integer         | not null                   |
+| `like_type`      | string(10)      | not null, default post     |
+| `created_at`     | datetime        | not null                   |
+| `updated_at`     | datetime        | not null                   |
 
 - `user_id` references `users(id)`
 - `post_id` references `posts(id)`
