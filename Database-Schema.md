@@ -31,14 +31,12 @@
 |------------------|-----------------|--------------------------|
 | `id`             | integer         | not null, primary key    |
 | `user_id`        | integer         | not null                 |
-| `wall_id`        | integer         | not null                 |
 | `body`           | text            | not null                 |
 | `photo_src`      | string(500)     |                          | 
 | `created_at`     | datetime        | not null                 |
 | `updated_at`     | datetime        | not null                 |
 
 - `user_id` references `users(id)`
-- `wall_id` references `users(id)`
 - A `post` **belongsTo** a `user`
 - A `post` **hasMany** `comments`
 - A `post` **hasMany** `likes`
@@ -58,6 +56,7 @@
 - `post_id` references `posts(id)`
 - A `comment` **belongsTo** a `user`
 - A `comment` **belongsTo** a `post`
+- A `comment` **hasMany** `likes`
 
 
 ## BONUS FEATURES
@@ -77,7 +76,7 @@
 - `post_id` references `posts(id)`
 - A `like` **belongsTo** a `user`
 - A `like` **belongsTo** a `post`
-
+- A `like` **belongsTo** a `comment`
 
 ### `friends`
 
