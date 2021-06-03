@@ -1,6 +1,6 @@
 # Welcome to the Flybook Wiki!
 
-_Flybook_, a pixel perfect [Facebook](https://facebook.com/) clone, is a popular social media website that allows users to publicly share profile, share posts, leave comments, and add other users as friends.
+_[Flybook](https://theflybook.herokuapp.com/)_, a pixel perfect [Facebook](https://facebook.com/) clone, is a popular social media website that allows users to publicly share profile, share posts, leave comments, and add other users as friends.
 
 ## [Feature List](https://github.com/rsdimatulac/Flybook/wiki/Feature-List)
 List of features needed for the minimum viable product(MVP).
