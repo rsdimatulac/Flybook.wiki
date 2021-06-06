@@ -23,7 +23,7 @@ _Flybook_, a pixel perfect [Facebook](https://facebook.com/) clone, is a popular
 - Logged in users can edit or delete comments.
 
 ## 6. Search
-- Logged in users can search for other users.
+- Logged in users can search for other users and redirected to their profile when selected.
 
 ## 7. BONUS: Friending
 - Logged in users can add and remove friends.
