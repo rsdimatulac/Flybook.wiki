@@ -1,5 +1,5 @@
 # Feature List
-_Flybook(https://theflybook.herokuapp.com/)_, a pixel perfect [Facebook](https://facebook.com/) clone, is a popular social media website that allows users to publicly share profile, share posts, leave comments, and add other users as friends.
+_[Flybook](https://theflybook.herokuapp.com/)_, a pixel perfect [Facebook](https://facebook.com/) clone, is a popular social media website that allows users to publicly share profile, share posts, leave comments, and add other users as friends.
 
 ## 1. User Authentication
 - Logged in users can sign up, log in and log out.
