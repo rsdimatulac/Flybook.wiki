@@ -12,7 +12,8 @@ _[Flybook](https://theflybook.herokuapp.com/)_, a pixel perfect [Facebook](https
 - Logged in users can see other users's profile if they are friends.
 
 ## 3. News Feed / Wall
-- Logged in users can view other people's posts on the newsfeed.
+- Logged in users can view friends' posts on the newsfeed.
+- Logged in users can view friends' lists on the newsfeed.
 
 ## 4. Posts
 - Logged in users can create posts with text and images.
@@ -23,10 +24,12 @@ _[Flybook](https://theflybook.herokuapp.com/)_, a pixel perfect [Facebook](https
 - Logged in users can edit or delete comments.
 
 ## 6. Search
-- Logged in users can search for other users and redirected to their profile when selected.
+- Logged in users can search for other users by names.
+- Logged in users will get redirected to the user profile when selected.
 
 ## 7. BONUS: Friending
 - Logged in users can add and remove friends.
+- Logged in users can confirm and cancel friend requests.
 
 ## 8. BONUS: Likes
 - Logged in users can like posts and comments.

@@ -24,6 +24,8 @@
 - A `user` **hasMany** `posts`
 - A `user` **hasMany** `comments`
 - A `user` **hasMany** `likes`
+- A `user` **hasMany** `friends`
+- A `user` **hasMany** `friend_requests`
 
 ### `posts`
 
@@ -60,9 +62,6 @@
 - A `comment` **belongsTo** a `post`
 - A `comment` **hasMany** `likes`
 
-
-## BONUS FEATURES
-
 ## `likes`
 
 | column name      | data type       | details                    |
@@ -94,4 +93,16 @@
 
 - `user_a` references `users(id)`
 - `user_b` references `users(id)`
-- A `user` **hasMany** `friends`
+
+### `friend_requests`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `sender_id`    | integer   | not null                       |
+| `receiver_id`  | integer   | not null                       |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+- `sender_id` references `users(id)`
+- `receiver_id` references `users(id)`
