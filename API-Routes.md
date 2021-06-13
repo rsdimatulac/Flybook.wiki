@@ -29,6 +29,7 @@
 * DELETE /api/friends/:fr_id - Delete a friend or cancel a friend request
 
 ### `likes`
+* GET /api/likes - Fetch all likes
 * POST /api/posts/:post_id/likes - like a post
 * POST /api/comments/:comment_id/likes - like a comment
 * DELETE /api/likes/:id - unlike a post or a comment
